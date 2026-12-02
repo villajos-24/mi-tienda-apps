@@ -1,0 +1,42 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "app-debug.apk": {
+    "hash": "b73b4d3f153274210d5e741698f9be125d5b85ead0d20b2f145241b23e4caea3",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "com.villajos24.mobilvr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.villajos24.mobilvr",
+    "versionCode": 1,
+    "name": "MovileVR",
+    "versionName": "1.0",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 37,
+    "sig": "051a3b5d674d233e406abe7663129161",
+    "signer": "c24b89fa5cfb691b9184f630f2ccdd9d9bc43aca311f4c143e0335318e566cd8",
+    "size": 8480482,
+    "apkName": "app-debug.apk",
+    "added": 1796176032.725171
+  },
+  "categories.txt": {
+    "name": "categories",
+    "apkName": "categories.txt",
+    "hash": "0e1e643678d5cfdfa710ffd2f6c0339aa281f01fb9dcfe34b7b5d4a3ebe94063",
+    "hashType": "sha256",
+    "ipfsCIDv1": null,
+    "versionCode": 0,
+    "versionName": "0e1e643",
+    "packageName": "0e1e643678d5cfdfa710ffd2f6c0339aa281f01fb9dcfe34b7b5d4a3ebe94063",
+    "size": 14,
+    "added": 1796176032.732002
+  }
+}
